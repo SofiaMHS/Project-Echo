@@ -1,0 +1,6 @@
+Name
+Ability
+
+This is a sample file, with sample text.
+This is meant to represent how our collectible text
+will be stored in the game. 
